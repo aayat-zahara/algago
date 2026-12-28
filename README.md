@@ -1,1 +1,1 @@
-# algago.github.io
+# algago.com
